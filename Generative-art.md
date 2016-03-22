@@ -10,4 +10,6 @@ I would like now to recreate it using pure Python with pypyjs
 
 First version of PyPyBox
 
-You can see a version here :  [PyPyBox](http://salvatore.diodev.fr/pypybox/) 
+You can see a version here :  [PyPyBox](http://salvatore.diodev.fr/pypybox/).
+
+Actually, I have to choose between several great Javascript librarries : ProcessingJS, P5JS, PixiJS..., if you have suggestions don't hesitate make a comment...
